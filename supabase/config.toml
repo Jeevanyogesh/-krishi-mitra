@@ -1,0 +1,59 @@
+project_id = "zfuzxzvypuegisfuqofu"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 15
+
+[studio]
+enabled = true
+port = 54323
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["https://localhost:3000"]
+jwt_expiry = 3600
+enable_refresh_token_rotation = true
+refresh_token_reuse_interval = 10
+enable_signup = true
+enable_anonymous_sign_ins = false
+
+[auth.email]
+enable_signup = true
+double_confirm_changes = true
+enable_confirmations = false
+
+[functions.ai-chat]
+enabled = true
+verify_jwt = false
+
+[functions.weather-soil-data]
+enabled = true
+verify_jwt = false
+
+[functions.crop-recommendations]
+enabled = true
+verify_jwt = false
+
+[functions.market-prices]
+enabled = true
+verify_jwt = false
+
+[functions.disease-detection]
+enabled = true
+verify_jwt = false
+
+[functions.seasonal-alerts]
+enabled = true
+verify_jwt = false
+
+[functions.crop-cultivation-guide]
+enabled = true
+verify_jwt = false
